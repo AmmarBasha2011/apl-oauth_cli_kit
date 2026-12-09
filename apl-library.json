@@ -1,20 +1,20 @@
 {
-  "name": "oauth_cli_kit",
-  "package": "oauth-cli-kit",
-  "version": "1.0.0",
-  "title": "مكتبة oauth_cli_kit — مكتبة oauth_cli_kit للغة APL للغة APL",
-  "description": "مكتبة oauth_cli_kit للغة APL. كلمات عربية للغة APL تلف حزمة oauth_cli_kit.",
-  "entry": "oauth_cli_kit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "oauth-cli-kit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "oauth_cli_kit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-oauth_cli_kit"
+ "name": "oauth_cli_kit",
+ "package": "oauth-cli-kit",
+ "version": "1.0.0",
+ "title": "مكتبة oauth_cli_kit للغة APL",
+ "description": "مكتبة oauth_cli_kit للغة APL. كلمات عربية للغة APL تلف حزمة oauth_cli_kit.",
+ "entry": "oauth_cli_kit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "oauth-cli-kit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "oauth_cli_kit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-oauth_cli_kit"
 }
